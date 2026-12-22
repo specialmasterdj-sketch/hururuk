@@ -4,8 +4,9 @@ window.HRK = {
  maxTops: 5,
  rabokkiTops: ["T07","T08","T09","T12","T15"],
  stores: [
-  {id:"las-olas",name:"Fort Lauderdale · Las Olas",addr:"510 NW 7th Ave, Fort Lauderdale, FL 33311",tel:"(754) 216-0106"},
-  {id:"pembroke",name:"Pembroke Pines",addr:"11230 Pines Blvd, Pembroke Pines, FL 33026",tel:"(754) 217-4919"}
+  {id:"pembroke",name:"Pembroke Pines",addr:"11230 Pines Blvd, Pembroke Pines, FL 33026",tel:"(754) 217-4919"},
+  {id:"hollywood",name:"Hollywood",addr:"2420 N Dixie Hwy, Hollywood, FL 33020",tel:"(754) 210-7965"},
+  {id:"las-olas",name:"Fort Lauderdale · Las Olas",addr:"510 NW 7th Ave, Fort Lauderdale, FL 33311",tel:"(754) 216-0106"}
  ],
  cooker: {
   1:{min:4,water:460}, 2:{min:6}, 3:{min:7}, stir:10, egg:60, cheese:20, plus:30
