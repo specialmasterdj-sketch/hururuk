@@ -25,6 +25,7 @@ function place(o){
   if(!it)throw Error('unknown item '+l.id);
   if(!(l.qty>0&&Number.isInteger(l.qty)))throw Error('bad quantity');
   const t=l.tops||[],ok=it.tops==='all'?D.toppings.map(x=>x.id):it.tops==='rabokki'?D.rabokkiTops:[];
+  if(o.mode==='dine'&&t.length)throw Error('dine-in toppings are paid at the counter');
   if(t.length>D.maxTops||new Set(t).size!==t.length||t.some(x=>!ok.includes(x)))throw Error('bad toppings for '+l.id);
   const gone=[l.id].concat(t).find(x=>off.includes(x));
   if(gone){const x=Error('sold out');x.sold=gone;throw x}});
