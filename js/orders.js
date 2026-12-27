@@ -7,7 +7,8 @@ const tell=()=>fns.forEach(f=>f());
 addEventListener('storage',e=>{if(e.key===KEY||e.key===SOLD||e.key===null)tell()});
 
 const cents=n=>Math.round(n*100);
-const byId=id=>D.items.find(i=>i.id===id), topById=id=>D.toppings.find(t=>t.id===id);
+const button=it=>it.btn||D.cooker.kind[it.cook]||0; // cooker button M1-M3, 0 = not set yet (rice cake)
+ const byId=id=>D.items.find(i=>i.id===id), topById=id=>D.toppings.find(t=>t.id===id);
 const unit=l=>(cents(byId(l.id).price)+(l.tops||[]).reduce((s,t)=>s+cents(topById(t).price),0))/100;
 const totals=lines=>{const sub=lines.reduce((s,l)=>s+cents(unit(l))*l.qty,0),tax=Math.round(sub*D.taxRate);return{sub:sub/100,tax:tax/100,total:(sub+tax)/100}};
 const day=t=>{const d=new Date(t);return d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate()};
@@ -40,6 +41,6 @@ function paid(id){const a=load(),o=a.find(x=>x.id===id);if(o){o.paid=true;save(a
 const sold=store=>read(SOLD,{})[store]||[];
 function toggleSold(store,id){const s=read(SOLD,{}),l=s[store]||[];s[store]=l.includes(id)?l.filter(x=>x!==id):l.concat(id);localStorage.setItem(SOLD,JSON.stringify(s));tell()}
 
-window.ORD={list:load,get:id=>load().find(o=>o.id===id),place,move,paid,totals,unit,hasRaw,byId,topById,sold,toggleSold,on:f=>fns.push(f),SOURCES,NEXT,
+window.ORD={list:load,get:id=>load().find(o=>o.id===id),place,move,paid,totals,unit,hasRaw,button,byId,topById,sold,toggleSold,on:f=>fns.push(f),SOURCES,NEXT,
  clearTests:()=>save(load().filter(o=>!o.test))};
 })();

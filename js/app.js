@@ -15,8 +15,8 @@ en:{menu:'Menu',cook:'Cook along',orders:'My orders',demo:'Preview. Orders stay 
  eName:'Enter a name so we can call you.',ePhone:'Enter a 10-digit phone number.',eSold:n=>`${n} just sold out. Remove it to continue.`,eFail:'The order did not go through. Try again.',
  thanks:'Your number',st:{new:'Order received',making:'Preparing your bowl',ready:'Ready at the counter',done:'Picked up',cancelled:'Cancelled. Please ask at the counter.'},goCook:'Start cooking',again:'Order more',selfmsg:'Pick your toppings from the cooler, pay at the counter, get your bowl, then cook it at the ramyun station.',outmsg:'Show this number at the counter.',
  noOrders:'No orders yet.',toMenu:'See the menu',cookT:'Cook it, stir it, hururuk!',cookP:'Set your bowl on the cooker, press the same button here, and we will tell you what to do and when.',
- m:{1:'Soup',2:'Stir',3:'Rice cake'},startT:'Start timer',stopT:'Stop',plus:'+30 sec',ready:'Ready when you are',stirC:'Stir!',stirS:'Keep stirring every 10 seconds',coolT:'Toppings: pick them in the store',coolP:'Take the small cups you like from the topping cooler and pay for them at the counter with your ramyun, before you cook.',at:{cooler:'Open cooler',dry:'Shelf by the cooler',counter:'Ask at the counter (must be fully cooked)'},topPay:'Toppings are not in this total. Pick them from the cooler and pay at the counter before you cook.',ask:'Where will you slurp?',doors:{dine:['Cook it here','Pick a ramyun, add toppings from the cooler, cook it yourself.'],takeout:['Take it with me','Pick a ramyun and toppings here. We cook it or pack a kit.']},dropped:'We took the toppings off your order. For dine in, pick them from the cooler in the store.',fin:'Done. Hururuk!',
- steps:[['Build your bowl','Noodles first, then soup powder and all your toppings on top. Finish this before you press START.'],['Center the bowl','Use only the HURURUK paper bowl. Place it in the middle of the cooker.'],['Press MENU, then START','Water pours in by itself.'],['Stir every 10 seconds','It keeps noodles from sticking and burning.'],['Wait 1 minute, then call our staff','The bowl is very hot. Our staff will move it for you.']],
+ m:{1:'Soup',2:'Thick noodle',3:'Stir-fry'},askM:'Rice cakes: our staff will set the cooker for you.',startT:'Start timer',stopT:'Stop',plus:'+30 sec',ready:'Ready when you are',stirC:'Stir!',stirS:'Keep stirring every 10 seconds',coolT:'Toppings: pick them in the store',coolP:'Take the small cups you like from the topping cooler and pay for them at the counter with your ramyun, before you cook.',at:{cooler:'Open cooler',dry:'Shelf by the cooler',counter:'Ask at the counter (must be fully cooked)'},topPay:'Toppings are not in this total. Pick them from the cooler and pay at the counter before you cook.',ask:'Where will you slurp?',doors:{dine:['Cook it here','Pick a ramyun, add toppings from the cooler, cook it yourself.'],takeout:['Take it with me','Pick a ramyun and toppings here. We cook it or pack a kit.']},dropped:'We took the toppings off your order. For dine in, pick them from the cooler in the store.',fin:'Done. Hururuk!',
+ steps:[['Build your bowl','Noodles first, then soup powder and all your toppings on top. Finish this before you press START.'],['Center the bowl','Use only the HURURUK paper bowl. Place it in the middle of the cooker.'],['Press M, then START','Check that the AUTO light is on. Water and time are automatic.'],['Stir often from the bottom','Every 10 seconds, until it stops. It keeps noodles from sticking and burning.'],['Wait 1 minute, then call our staff','The bowl is very hot. Our staff will move it for you.']],
  tap:'Touch to order',foot:'HURURUK is the ramyun bar inside Kimchi Mart. Hururuk is the sound of a good noodle slurp.',brands:'Product names belong to their makers. HURURUK cooks and serves their noodles and is not affiliated with them.',another:'New order'},
 ko:{menu:'메뉴',cook:'같이 끓이기',orders:'내 주문',demo:'미리보기입니다. 주문은 이 기기에만 저장되고 결제되지 않습니다.',store:'받는 매장',dine:'매장에서',takeout:'포장',opens:'곧 오픈',nosend:'미리보기 주문입니다. 매장에 전달되지 않으며 음식도 준비되지 않습니다.',
  all:'맵기 전체',h0:'순한맛',h1:'중간',h2:'매운맛',find:'메뉴 찾기',none:'맞는 메뉴가 없습니다. 다른 단어나 맵기로 찾아보세요.',
@@ -31,8 +31,8 @@ ko:{menu:'메뉴',cook:'같이 끓이기',orders:'내 주문',demo:'미리보기
  eName:'불러 드릴 이름을 적어 주세요.',ePhone:'전화번호 10자리를 적어 주세요.',eSold:n=>`${n}이(가) 방금 품절됐습니다. 빼고 다시 주문해 주세요.`,eFail:'주문이 들어가지 않았습니다. 다시 눌러 주세요.',
  thanks:'주문 번호',st:{new:'주문 접수',making:'그릇 준비 중',ready:'카운터에서 받아가세요',done:'수령 완료',cancelled:'취소된 주문입니다. 카운터에 문의해 주세요.'},goCook:'끓이기 시작',again:'더 주문하기',selfmsg:'쿨러에서 토핑을 골라 카운터에서 계산하고, 그릇을 받아 라면 조리대에서 끓이세요.',outmsg:'카운터에서 이 번호를 보여 주세요.',
  noOrders:'아직 주문이 없습니다.',toMenu:'메뉴 보기',cookT:'끓이고, 젓고, 후루룩!',cookP:'그릇을 조리기에 올리고 같은 버튼을 여기서도 누르세요. 언제 무엇을 할지 알려 드립니다.',
- m:{1:'국물',2:'볶음',3:'떡볶이'},startT:'타이머 시작',stopT:'정지',plus:'+30초',ready:'준비되면 시작하세요',stirC:'저어 주세요!',stirS:'10초마다 저어 주세요',coolT:'토핑은 매장에서 고르세요',coolP:'토핑 쿨러에서 원하는 작은 용기를 골라, 끓이기 전에 카운터에서 라면과 함께 계산하세요.',at:{cooler:'오픈 쿨러',dry:'쿨러 옆 선반',counter:'카운터에 말씀하세요 (완전히 익혀 드세요)'},topPay:'토핑 값은 이 금액에 없습니다. 쿨러에서 골라 끓이기 전에 카운터에서 계산하세요.',ask:'어디서 후루룩 하실까요?',doors:{dine:['여기서 끓이기','라면을 고르고, 쿨러에서 토핑을 집어 직접 끓입니다.'],takeout:['가져가기','라면과 토핑을 여기서 고르면 끓여 드리거나 키트로 싸 드립니다.']},dropped:'담아 둔 토핑은 뺐습니다. 매장에서는 쿨러에서 직접 고르세요.',fin:'완성! 후루룩~',
- steps:[['그릇 채우기','면을 먼저 넣고 스프와 토핑을 모두 면 위에 올리세요. START를 누르기 전에 끝내세요.'],['가운데 놓기','후루룩 종이 그릇만 사용하고 조리기 한가운데 놓으세요.'],['MENU 누르고 START','물은 자동으로 나옵니다.'],['10초마다 젓기','면이 붙거나 타지 않습니다.'],['1분 기다리고 직원 부르기','그릇이 매우 뜨겁습니다. 직원이 옮겨 드립니다.']],
+ m:{1:'국물',2:'굵은 면',3:'볶음'},askM:'떡볶이·라볶이는 직원이 조리기를 맞춰 드립니다.',startT:'타이머 시작',stopT:'정지',plus:'+30초',ready:'준비되면 시작하세요',stirC:'저어 주세요!',stirS:'10초마다 저어 주세요',coolT:'토핑은 매장에서 고르세요',coolP:'토핑 쿨러에서 원하는 작은 용기를 골라, 끓이기 전에 카운터에서 라면과 함께 계산하세요.',at:{cooler:'오픈 쿨러',dry:'쿨러 옆 선반',counter:'카운터에 말씀하세요 (완전히 익혀 드세요)'},topPay:'토핑 값은 이 금액에 없습니다. 쿨러에서 골라 끓이기 전에 카운터에서 계산하세요.',ask:'어디서 후루룩 하실까요?',doors:{dine:['여기서 끓이기','라면을 고르고, 쿨러에서 토핑을 집어 직접 끓입니다.'],takeout:['가져가기','라면과 토핑을 여기서 고르면 끓여 드리거나 키트로 싸 드립니다.']},dropped:'담아 둔 토핑은 뺐습니다. 매장에서는 쿨러에서 직접 고르세요.',fin:'완성! 후루룩~',
+ steps:[['그릇 채우기','면을 먼저 넣고 스프와 토핑을 모두 면 위에 올리세요. START를 누르기 전에 끝내세요.'],['가운데 놓기','후루룩 종이 그릇만 사용하고 조리기 한가운데 놓으세요.'],['M 버튼, 그다음 START','AUTO 불이 켜졌는지 보세요. 물과 시간은 자동입니다.'],['바닥부터 자주 젓기','멈출 때까지 10초마다. 면이 붙거나 타지 않습니다.'],['1분 기다리고 직원 부르기','그릇이 매우 뜨겁습니다. 직원이 옮겨 드립니다.']],
  tap:'눌러서 주문하기',foot:'HURURUK은 김치마트 안의 라면 바입니다. 후루룩은 면을 맛있게 먹는 소리입니다.',brands:'제품명은 각 제조사의 것입니다. HURURUK은 제품을 조리해 판매하며 제조사와 제휴 관계가 아닙니다.',another:'새 주문'},
 es:{menu:'Menú',cook:'Cocina',orders:'Mis pedidos',demo:'Vista previa. Los pedidos se quedan en este dispositivo y no se cobra nada.',store:'Recoger en',dine:'Comer aquí',takeout:'Para llevar',opens:'abre pronto',nosend:'Esto es una vista previa. Tu pedido NO se envía a la tienda y no se preparará comida.',
  all:'Todos',h0:'Suave',h1:'Medio',h2:'Picante',find:'Buscar en el menú',none:'No hay resultados. Prueba otra palabra o nivel de picante.',
@@ -47,8 +47,8 @@ es:{menu:'Menú',cook:'Cocina',orders:'Mis pedidos',demo:'Vista previa. Los pedi
  eName:'Escribe un nombre para llamarte.',ePhone:'Escribe un teléfono de 10 dígitos.',eSold:n=>`${n} se acaba de agotar. Quítalo para continuar.`,eFail:'El pedido no se envió. Inténtalo de nuevo.',
  thanks:'Tu número',st:{new:'Pedido recibido',making:'Preparando tu tazón',ready:'Listo en el mostrador',done:'Entregado',cancelled:'Cancelado. Pregunta en el mostrador.'},goCook:'Empezar a cocinar',again:'Pedir más',selfmsg:'Elige toppings en el refrigerador, paga en el mostrador, recibe tu tazón y cocínalo en la estación de ramyun.',outmsg:'Muestra este número en el mostrador.',
  noOrders:'Aún no hay pedidos.',toMenu:'Ver el menú',cookT:'Cocina, revuelve, ¡hururuk!',cookP:'Pon tu tazón en la estufa, presiona el mismo botón aquí y te diremos qué hacer y cuándo.',
- m:{1:'Caldo',2:'Salteado',3:'Tteok'},startT:'Iniciar',stopT:'Parar',plus:'+30 s',ready:'Cuando quieras',stirC:'¡Revuelve!',stirS:'Revuelve cada 10 segundos',coolT:'Los toppings se eligen en la tienda',coolP:'Toma los vasitos que quieras del refrigerador de toppings y págalos en el mostrador con tu ramyun, antes de cocinar.',at:{cooler:'Refrigerador abierto',dry:'Estante junto al refrigerador',counter:'Pídelos en el mostrador (cocinar por completo)'},topPay:'Los toppings no están en este total. Elígelos en el refrigerador y paga en el mostrador antes de cocinar.',ask:'¿Dónde vas a sorber?',doors:{dine:['Cocinar aquí','Elige un ramyun, toma toppings del refrigerador y cocina tú.'],takeout:['Para llevar','Elige ramyun y toppings aquí. Lo cocinamos o va en kit.']},dropped:'Quitamos los toppings de tu pedido. Para comer aquí, elígelos en el refrigerador de la tienda.',fin:'¡Listo! Hururuk',
- steps:[['Arma tu tazón','Primero los fideos, luego el polvo y todos los toppings encima. Termina antes de presionar START.'],['Centra el tazón','Usa solo el tazón de papel HURURUK, en el centro de la estufa.'],['Presiona MENU y START','El agua sale sola.'],['Revuelve cada 10 segundos','Así los fideos no se pegan ni se queman.'],['Espera 1 minuto y llama al personal','El tazón está muy caliente. Nuestro personal lo mueve por ti.']],
+ m:{1:'Caldo',2:'Fideo grueso',3:'Salteado'},askM:'Tteok: nuestro personal ajusta la estufa por ti.',startT:'Iniciar',stopT:'Parar',plus:'+30 s',ready:'Cuando quieras',stirC:'¡Revuelve!',stirS:'Revuelve cada 10 segundos',coolT:'Los toppings se eligen en la tienda',coolP:'Toma los vasitos que quieras del refrigerador de toppings y págalos en el mostrador con tu ramyun, antes de cocinar.',at:{cooler:'Refrigerador abierto',dry:'Estante junto al refrigerador',counter:'Pídelos en el mostrador (cocinar por completo)'},topPay:'Los toppings no están en este total. Elígelos en el refrigerador y paga en el mostrador antes de cocinar.',ask:'¿Dónde vas a sorber?',doors:{dine:['Cocinar aquí','Elige un ramyun, toma toppings del refrigerador y cocina tú.'],takeout:['Para llevar','Elige ramyun y toppings aquí. Lo cocinamos o va en kit.']},dropped:'Quitamos los toppings de tu pedido. Para comer aquí, elígelos en el refrigerador de la tienda.',fin:'¡Listo! Hururuk',
+ steps:[['Arma tu tazón','Primero los fideos, luego el polvo y todos los toppings encima. Termina antes de presionar START.'],['Centra el tazón','Usa solo el tazón de papel HURURUK, en el centro de la estufa.'],['Presiona M y luego START','Revisa que la luz AUTO esté encendida. Agua y tiempo automáticos.'],['Revuelve seguido desde el fondo','Cada 10 segundos, hasta que pare. Así no se pegan ni se queman.'],['Espera 1 minuto y llama al personal','El tazón está muy caliente. Nuestro personal lo mueve por ti.']],
  tap:'Toca para ordenar',foot:'HURURUK es la barra de ramyun dentro de Kimchi Mart. Hururuk es el sonido de sorber fideos.',brands:'Los nombres de productos pertenecen a sus fabricantes. HURURUK cocina y sirve sus fideos y no está afiliado a ellos.',another:'Nuevo pedido'}
 };
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('hrk_'+k))??d}catch(_){return d}}, put=(k,v)=>localStorage.setItem('hrk_'+k,JSON.stringify(v));
@@ -59,9 +59,9 @@ let mode=get('mode','dine'), cart=get('cart',[]).filter(l=>ORD.byId(l.id)&&(l.to
 const nm=o=>lang==='ko'?o.ko:lang==='es'&&o.es?o.es:o.en, tops=it=>it.tops==='all'?D.toppings:it.tops==='rabokki'?D.rabokkiTops.map(ORD.topById):[];
 const lv=h=>h<=1?0:h<=3?1:2;
 const heatOf=h=>`<span class="hrr"><span aria-hidden="true">${(lang==='ko'?['후','루','룩']:['hu','ru','ruk']).map((x,i)=>`<i class="${i<=lv(h)?'':'o'}">${x}</i>`).join('')}</span>${t['h'+lv(h)]}</span>`;
-const kind=it=>({1:t.soup,2:t.stir,3:t.tok})[it.lazo];
+const kind=it=>({1:t.soup,2:t.stir,3:t.tok})[it.cook];
 const warnBox=()=>{const w=D.warn[lang];return `<div class="hotbox"><h3>${ART.hot}<span>${w.word}<b>${w.head}</b></span></h3><p>${w.lead}</p><ol>${w.rules.map(r=>`<li><b>${r[0]}</b> ${r[1]}</li>`).join('')}</ol><p class="burn"><b>${w.burn[0]}</b> ${w.burn[1]}</p><p>${w.help}</p></div>`};
-const selfCook=()=>mode==='dine'&&cart.some(l=>ORD.byId(l.id).lazo);
+const selfCook=()=>mode==='dine'&&cart.some(l=>ORD.byId(l.id).cook);
 let dropped=false;
 function fixCart(){
  if(mode!=='dine'||!cart.some(l=>l.tops.length)){dropped=false;return}
@@ -126,7 +126,7 @@ function drawItem(){
  const it=ORD.byId(cur.id),dine=mode==='dine',all=tops(it),list=dine?[]:all,off=ORD.sold(store),keep=$('#dlg .body')?.scrollTop||0;
  const btn=x=>{const on=cur.tops.includes(x.id);return `<button data-top="${x.id}" aria-pressed="${on}"${!on&&(cur.tops.length>=D.maxTops||off.includes(x.id))?' disabled':''}>${ART.top(x.id)}<b>${esc(nm(x))}${x.raw?' *':''}</b><span>${off.includes(x.id)?t.sold:'+'+money(x.price)}</span></button>`};
  $('#dlg').innerHTML=`<button class="x" data-close aria-label="Close">×</button><div class="it"><div class="stage" id="stage">${ART.item(it)}<div class="mytops" id="on">${cur.tops.map(ART.top).join('')}</div></div>
- <div class="form"><div class="body"><h2>${esc(nm(it))}${it.raw?' *':''}</h2><div class="meta"><span>${lang==='ko'?esc(it.en):esc(it.ko)}</span>${it.lazo?`<span>${kind(it)}</span>`:''}${it.heat!==undefined?`${heatOf(it.heat)}`:''}</div>
+ <div class="form"><div class="body"><h2>${esc(nm(it))}${it.raw?' *':''}</h2><div class="meta"><span>${lang==='ko'?esc(it.en):esc(it.ko)}</span>${it.cook?`<span>${kind(it)}</span>`:''}${it.heat!==undefined?`${heatOf(it.heat)}`:''}</div>
  ${it.d?`<p>${it.d[lang==='ko'?1:lang==='es'?2:0]}</p>`:''}${it.base?`<p class="adv" style="margin-top:8px"><b>${t.comes}:</b> ${it.base.map(b=>esc(nm(ORD.topById(b)))).join(', ')}</p>`:''}
  ${dine&&all.length?coolBox(all):''}${list.length?`<h3>${t.tops}<span id="cnt">${t.upto(cur.tops.length)}</span></h3>${['protein','more','veg'].map(g=>{const a=list.filter(x=>x.g===g);return a.length?`<p style="font-weight:700;margin:12px 0 6px">${t[g]}</p><div class="tops">${a.map(btn).join('')}</div>`:''}).join('')}`:''}
  <label class="f" for="note">${t.note}<textarea id="note" rows="2" maxlength="140" placeholder="${t.noteph}">${esc(cur.note)}</textarea></label>
@@ -152,7 +152,7 @@ function addLine(){
 let co=null;
 function openCheck(){panel=false;co=Object.assign({name:'',phone:'',when:0,cook:'us'},KIOSK?{}:get('me',{}),{when:0,ack:false});drawCheck();if(!$('#dlg').open)$('#dlg').showModal()}
 function drawCheck(){
- const T=ORD.totals(cart),noodle=cart.some(l=>ORD.byId(l.id).lazo),raw=ORD.hasRaw(cart),press=(k,v,h)=>`<button data-co="${k}" data-v="${v}" aria-pressed="${co[k]==v}"${v==='kit'&&raw?' disabled':''}>${h}</button>`;
+ const T=ORD.totals(cart),noodle=cart.some(l=>ORD.byId(l.id).cook),raw=ORD.hasRaw(cart),press=(k,v,h)=>`<button data-co="${k}" data-v="${v}" aria-pressed="${co[k]==v}"${v==='kit'&&raw?' disabled':''}>${h}</button>`;
  if(raw)co.cook='us';
  $('#dlg').innerHTML=`<button class="x" data-close aria-label="Close">×</button><form class="co" id="cof" novalidate><h2>${t.co}</h2><p>${D.stores.find(s=>s.id===store).name} · ${t[mode]}</p>
  <div class="two"><label class="f" for="cn">${t.name}<input id="cn" maxlength="40" autocomplete="${KIOSK?'off':'name'}" value="${esc(co.name)}"></label>${KIOSK?'':`<label class="f" for="cp">${t.phone}<input id="cp" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" value="${esc(co.phone)}"></label>`}</div>${KIOSK?'':`<p class="adv" style="margin-top:6px">${t.phn}</p>`}
@@ -177,7 +177,7 @@ function submit(){
 const what=o=>o.lines.map(l=>`${l.qty} × ${esc(nm(ORD.byId(l.id)))}`).join(', ');
 function drawOrder(id){
  const o=ORD.get(id); if(!o)return drawOrders(); const seq=['new','making','ready','done'],at=seq.indexOf(o.status);
- const cookable=o.mode==='dine'&&o.lines.some(l=>ORD.byId(l.id).lazo);
+ const cookable=o.mode==='dine'&&o.lines.some(l=>ORD.byId(l.id).cook);
  $('#main').innerHTML=`<div class="wrap page"><div class="ticket"><div class="l"><h2>${t.thanks}</h2><div class="num">${o.no}</div><p style="font-weight:700">${esc(o.name)} · ${t[o.mode]||''}</p><p>${D.live?(cookable?t.selfmsg:t.outmsg):`<b>${t.nosend}</b>`}</p></div>
  <div class="r">${o.status==='cancelled'?`<h3 style="margin-bottom:20px">${t.st.cancelled}</h3>`:`<ul class="steps">${seq.map((s,i)=>`<li class="${i<at?'on':i===at?'on '+(s==='done'?'':'now'):''}">${t.st[s]}</li>`).join('')}</ul>`}
  <p>${what(o)}</p><div class="sum" style="padding-inline:0"><div class="t"><span>${t.total}</span><span>${money(o.total)}</span></div></div>
@@ -190,10 +190,10 @@ function drawOrders(){
 
 let ck=null,tick=0; const stopClock=()=>{clearInterval(tick);tick=0};
 function drawCook(id){
- const o=id&&ORD.get(id),l=o&&o.lines.find(x=>ORD.byId(x.id).lazo),it=l?ORD.byId(l.id):D.items[0];
- ck={it,m:it.lazo,extra:0,t0:0};
+ const o=id&&ORD.get(id),l=o&&o.lines.find(x=>ORD.byId(x.id).cook),it=l?ORD.byId(l.id):D.items[0];
+ ck={it,m:ORD.button(it),extra:0,t0:0};
  $('#main').innerHTML=`<div class="wrap page"><h1>${t.cookT}</h1><p style="max-width:60ch;margin-top:10px">${t.cookP}</p>${warnBox()}<div class="cook"><div class="stage"><div id="pot">${ART.item(it)}</div><div class="clock" id="clock"></div><div class="prog"><i id="pg"></i></div><div class="cue" id="cue" aria-live="assertive"></div></div>
- <div><div class="modes" role="group">${[1,2,3].map(m=>`<button data-m="${m}" aria-pressed="${m===ck.m}">MENU ${m}<small>${t.m[m]} · ${D.cooker[m].min}:00</small></button>`).join('')}</div><div class="two" style="grid-template-columns:2fr 1fr"><button class="go" id="run">${t.startT}</button><button class="go alt" id="plus">${t.plus}</button></div>
+ <div><div class="modes" role="group">${[1,2,3].map(m=>`<button data-m="${m}" aria-pressed="${m===ck.m}">M${m}<small>${t.m[m]} · ${mmss(D.cooker[m].sec)}</small></button>`).join('')}</div><div class="two" style="grid-template-columns:2fr 1fr"><button class="go" id="run">${t.startT}</button><button class="go alt" id="plus">${t.plus}</button></div>
  <ol class="how" style="margin-top:14px">${t.steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('')}</ol></div></div></div>`;
  beat();
 }
@@ -203,9 +203,11 @@ function cueAt(left,total){ // what the guest should do right now
  const run=total-left; if(run>=20&&run%c.stir<3)return['hit',t.stirC];
  return['',t.stirS];
 }
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 function beat(){
- if(!$('#clock'))return stopClock(); const total=D.cooker[ck.m].min*60+ck.extra,left=ck.t0?Math.max(0,total-Math.floor((Date.now()-ck.t0)/1000)):total;
- $('#clock').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0'); $('#pg').style.width=(100-left/total*100)+'%';
+ if(!$('#clock'))return stopClock(); $('#run').disabled=$('#plus').disabled=!ck.m; if(!ck.m){$('#clock').textContent='-:--';$('#pg').style.width='0';$('#cue').className='cue';$('#cue').textContent=t.askM;$('#run').textContent=t.startT;return}
+ const total=D.cooker[ck.m].sec+ck.extra,left=ck.t0?Math.max(0,total-Math.floor((Date.now()-ck.t0)/1000)):total;
+ $('#clock').textContent=mmss(left); $('#pg').style.width=(100-left/total*100)+'%';
  const [k,m]=ck.t0?cueAt(left,total):['',t.ready],q=$('#cue'); q.className='cue '+k; if(q.textContent!==m)q.textContent=m;
  $('#run').textContent=ck.t0&&left?t.stopT:t.startT; if(ck.t0&&!left)stopClock();
 }
